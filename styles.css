@@ -695,47 +695,50 @@ a {
   margin: 0;
 }
 
-/* Tools Horizontal Row List (Spyker Events Aesthetic) */
-.tools-row-list {
-  border-top: 1px solid var(--hairline);
-}
-
-.tool-row {
+/* Tools Card Grid */
+.tools-card-grid {
   display: grid;
-  grid-template-columns: 180px 260px 1fr;
-  align-items: center;
-  gap: 1.5rem;
-  padding: 1.65rem 0.5rem;
-  border-bottom: 1px solid var(--hairline);
-  transition: background 0.2s ease;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
 }
 
-.tool-row:hover {
+.tool-card {
+  background: var(--surface-alt);
+  border: 1px solid var(--hairline);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.tool-card:hover {
   background: var(--off-white);
+  border-color: var(--accent-dark);
+  transform: translateY(-2px);
 }
 
 .tool-cat {
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.18em;
-  color: var(--muted);
+  color: var(--accent-dark);
 }
 
 .tool-name {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 1.35rem;
+  font-size: 1.5rem;
   font-weight: 600;
   letter-spacing: 0.06em;
+  color: var(--ink);
+  margin: 0;
 }
 
 .tool-desc {
   font-size: 0.92rem;
   color: var(--muted);
-}
-
-.tool-arrow {
-  text-align: right;
-  color: var(--muted);
+  margin: 0;
+  line-height: 1.65;
 }
 
 /* Cost Savings Calculator */
